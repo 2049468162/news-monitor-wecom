@@ -1,0 +1,53 @@
+==========================================
+Go 新闻监控系统 - 快速运行指南
+==========================================
+
+问题：运行 go run .\main_async.go 出现 undefined 错误
+
+原因：需要同时编译所有 .go 文件
+
+==========================================
+正确的运行方式
+==========================================
+
+方法1：运行所有文件（推荐）
+---------------------------
+go run .
+
+
+方法2：运行监控推送程序
+---------------------------
+go run main_monitor.go
+
+
+方法3：列出所有文件运行（如果方法1不行）
+---------------------------
+go run *.go
+
+
+方法4：手动列出所有文件
+---------------------------
+go run main_async.go bjd.go bjnews.go jmapp.go ycwb.go hongwang.go pengpai.go sgapp.go dycj.go caixin.go zaobao.go bdapp.go shangyou.go mrjj.go hbrb.go ahapp.go dxxw.go dzplus.go dswbapp.go infzm.go xhs.go jmapp_mirror.go fm.go hbapp.go zlxwapp.go dxapp.go xdplus.go cgapp.go xjb.go utils.go
+
+
+==========================================
+程序说明
+==========================================
+
+main_async.go    - 测试程序（单次运行，不推送）
+main_monitor.go  - 监控推送程序（持续运行，自动推送）
+
+==========================================
+推荐运行命令
+==========================================
+
+# 运行监控推送程序（推荐）
+go run main_monitor.go
+
+# 或者运行测试程序
+go run .
+
+==========================================
+
+
+
